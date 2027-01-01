@@ -42,7 +42,7 @@ end
 // 2. current state register
 always @(posedge clk, negedge rst_n) begin
 	if (!rst_n) state <= IDLE; // reset current state to IDLE
-	else state <= next;
+	else state <= next; // update current state
 end
 
 
