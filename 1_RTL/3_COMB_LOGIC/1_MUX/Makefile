@@ -12,7 +12,7 @@ elab:
 	xmelab -MESS -access rwc tb_gpio_mux
 
 sim:
-	xmsim -MESS tb_gpio_mux 
+	xmsim -MESS tb_gpio_mux
 
 
 all: clean set compile elab sim

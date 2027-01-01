@@ -1,6 +1,6 @@
 clean: 
 	rm -rf 	cds.lib hdl.var *.lib waves.shm *.log *.key *.dsn *.trn *.vcd \
-		.simvision .symbol* xcelium.d
+			.simvision .symbol* xcelium.d
 set: 
 	touch cds.lib hdl.var
 	mkdir work.lib
@@ -12,7 +12,7 @@ elab:
 	xmelab -MESS -access rwc tb_d_latch
 
 sim:
-	xmsim -MESS tb_d_latch 
+	xmsim -MESS tb_d_latch
 
 
 all: clean set compile elab sim

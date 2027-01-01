@@ -1,4 +1,4 @@
-## set Simulation
+## Set Simulation
 touch cds.lib hdl.var
 mkdir work.lib
 echo "define work_lib ./work.lib" >> ./cds.lib

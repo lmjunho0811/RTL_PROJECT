@@ -33,3 +33,4 @@ end
 assign o_parallel_out = r_shift;
 
 endmodule
+

@@ -20,3 +20,4 @@ assign o_equal = (i_a == i_b) ;
 assign o_greater = (i_a > i_b);
 assign o_less = (i_a < i_b)   ;
 endmodule
+

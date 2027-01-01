@@ -20,21 +20,21 @@ output 	[3:0] 	o_out2		;
 
 
 // behavioral modeling: 1-bit register
-reg o_out1					; // type overriding			
+reg o_out1							; // type overriding
 always @(posedge clk or negedge rst_n) 
 begin
 	if ( ~rst_n ) o_out1 <= 1'b0		; // active low | rst enable
-	else 		  o_out1 <= i_in1	;
+	else 		  o_out1 <= i_in1		;
 end
 
 
 
 // behavioral meodeling: 4-bit register
-reg [3:0] o_out2				;
+reg [3:0] o_out2						;
 always @(posedge clk, negedge rst_n) 
 begin
 	if ( ~rst_n ) o_out2 <= 4'b0		;
-	else 		  o_out2 <= i_in2	;
+	else 		  o_out2 <= i_in2		;
 end
 	
 endmodule
