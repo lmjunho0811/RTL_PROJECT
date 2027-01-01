@@ -16,8 +16,8 @@ Verilog RTL 시뮬레이션, Genus 합성, Innovus 배치배선을 실습하고 
 | RTL 설계 | [1_RTL](1_RTL) | 조합회로 7개, 순차회로 5개, FSM 4개 시뮬레이션 완료 |
 | 시뮬레이션 | [2_SIM](2_SIM) | 파이프라인 예제 시뮬레이션 완료 |
 | 합성 | [3_SYN](3_SYN) | Genus 합성 완료 |
-| 논리 등가성 검사 | [4_EC](4_EC) | Conformal로 합성 전후 회로의 논리를 비교하는 단계 |
-| 배치배선 | [5_APR](5_APR) | Innovus로 Floorplan, Power Plan, Placement, CTS 완료 |
+| 논리 등가성 검사 | [4_EC](4_EC) | Conformal로 합성 전후 회로의 논리 비교 완료 |
+| 배치배선 | [5_APR](5_APR) | Innovus로 p&r 완료 |
 
 ### RTL 예제
 
