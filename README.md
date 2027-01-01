@@ -15,7 +15,7 @@ Verilog RTL 설계와 시뮬레이션에서 시작해 합성, 논리 등가성 �
 | 참고 문서 | [0_DOCS](0_DOCS) | 강의 자료, 실습 교재, 기술 문서 정리 완료 |
 | RTL 설계 | [1_RTL](1_RTL) | Verilog 조합회로, 순차회로, FSM 시뮬레이션과 파형 확인 완료 |
 | 시뮬레이션 | [2_SIM](2_SIM) | Xcelium으로 파이프라인 회로 시뮬레이션 완료 |
-| 합성 | [3_SYN](3_SYN) | 제약 조건(SDC)과 Tcl 예제 정리, 제공된 Cortex-M0 시스템 넷리스트를 포함한 SoC 최상위 설계를 Genus로 합성하고 타이밍·면적·전력 보고서 생성 완료 |
+| 합성 | [3_SYN](3_SYN) | Genus로 Cortex-M0 SoC 최상위 합성, 타이밍·면적·전력 확인 완료 |
 | 논리 등가성 검사 | [4_EC](4_EC) | Conformal로 합성과 배치배선 전후 회로의 논리 비교 완료 |
 | 배치배선 | [5_APR](5_APR) | GPDK045 공정의 Cortex-M0 SoC 실습, Innovus로 P&R 완료 |
 
