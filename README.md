@@ -19,6 +19,8 @@ Verilog RTL 설계와 시뮬레이션에서 시작해 합성, 논리 등가성 �
 | 논리 등가성 검사 | [4_EC](4_EC) | Conformal로 합성과 배치배선 전후 회로의 논리 비교 완료 |
 | 배치배선 | [5_APR](5_APR) | GPDK045 공정의 Cortex-M0 SoC 실습, Innovus로 P&R 완료 |
 
+전체 폴더 목차는 [TOC.md](TOC.md)에 있습니다.
+
 ### RTL 예제
 
 - **조합회로:** [MUX](1_RTL/3_COMB_LOGIC/1_MUX), [Encoder](1_RTL/3_COMB_LOGIC/2_ENCODER), [Decoder](1_RTL/3_COMB_LOGIC/3_DECODER), [Comparator](1_RTL/3_COMB_LOGIC/4_COMPARATOR), [3-State Bus 3종](1_RTL/3_COMB_LOGIC/5_THREE_STATE_BUS)

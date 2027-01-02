@@ -1,0 +1,72 @@
+# Table Of Contents
+
+RTL_PROJECT 전체 폴더 목차입니다. 폴더 이름을 누르면 그 폴더로 이동합니다.
+
+## [0_DOCS](0_DOCS) 참고 문서
+
+- [1_EDU_REF](0_DOCS/1_EDU_REF): 강의 자료
+  - [1_DESIGN](0_DOCS/1_EDU_REF/1_DESIGN): 설계 강의 D1~D7
+  - [2_IMPLEMENTATION](0_DOCS/1_EDU_REF/2_IMPLEMENTATION): 구현 강의 I1~I3
+- [2_TECH_REF](0_DOCS/2_TECH_REF): 기술 문서
+
+## [1_RTL](1_RTL) RTL 설계
+
+- [0_SAMPLE_SCRIPT](1_RTL/0_SAMPLE_SCRIPT): 시뮬레이션 스크립트 틀
+- [1_TASK](1_RTL/1_TASK)
+- [2_TINY_PROJECT](1_RTL/2_TINY_PROJECT)
+- [3_COMB_LOGIC](1_RTL/3_COMB_LOGIC): 조합회로
+  - [1_MUX](1_RTL/3_COMB_LOGIC/1_MUX): 멀티플렉서
+  - [2_ENCODER](1_RTL/3_COMB_LOGIC/2_ENCODER): 인코더(인터럽트 컨트롤러)
+  - [3_DECODER](1_RTL/3_COMB_LOGIC/3_DECODER): 디코더(BCD-7세그먼트)
+  - [4_COMPARATOR](1_RTL/3_COMB_LOGIC/4_COMPARATOR): 비교기
+  - [5_THREE_STATE_BUS](1_RTL/3_COMB_LOGIC/5_THREE_STATE_BUS): 3-상태 버스
+    - [1_DATA_BUS_DRIVER](1_RTL/3_COMB_LOGIC/5_THREE_STATE_BUS/1_DATA_BUS_DRIVER): 데이터 버스 드라이버
+    - [2_MULTIPLEXED_BUS_DRIVER](1_RTL/3_COMB_LOGIC/5_THREE_STATE_BUS/2_MULTIPLEXED_BUS_DRIVER): 다중화 버스 드라이버
+    - [3_BIDIRECTIONAL_BUS_DRIVER](1_RTL/3_COMB_LOGIC/5_THREE_STATE_BUS/3_BIDIRECTIONAL_BUS_DRIVER): 양방향 버스 드라이버
+- [4_SEQ_LOGIC](1_RTL/4_SEQ_LOGIC): 순차회로
+  - [1_LATCH](1_RTL/4_SEQ_LOGIC/1_LATCH): D 래치
+  - [2_REGISTER](1_RTL/4_SEQ_LOGIC/2_REGISTER): 레지스터
+  - [3_FREQ_DIVIDER](1_RTL/4_SEQ_LOGIC/3_FREQ_DIVIDER): 주파수 분주기
+  - [4_SHIFT_REGISTER](1_RTL/4_SEQ_LOGIC/4_SHIFT_REGISTER): 시프트 레지스터
+  - [5_REGISTER_MAP](1_RTL/4_SEQ_LOGIC/5_REGISTER_MAP): 레지스터 맵
+- [5_FSM](1_RTL/5_FSM): 유한 상태 머신
+  - [1_MOORE_MACHINE](1_RTL/5_FSM/1_MOORE_MACHINE): 무어 머신
+    - [1_assign_output](1_RTL/5_FSM/1_MOORE_MACHINE/1_assign_output): assign 문 출력
+    - [2_always_output](1_RTL/5_FSM/1_MOORE_MACHINE/2_always_output): always 문 출력
+    - [3_reg_output](1_RTL/5_FSM/1_MOORE_MACHINE/3_reg_output): 레지스터 출력
+  - [2_MEALY_MACHINE](1_RTL/5_FSM/2_MEALY_MACHINE): 밀리 머신
+
+## [2_SIM](2_SIM) 시뮬레이션
+
+- [0_SAMPLE](2_SIM/0_SAMPLE): 파이프라인 덧셈기
+
+## [3_SYN](3_SYN) 합성
+
+- [0_DOCS](3_SYN/0_DOCS): 실습 안내서
+- [1_LIB](3_SYN/1_LIB): 표준 셀 라이브러리
+- [2_CONSTRAINTS](3_SYN/2_CONSTRAINTS): 타이밍 제약(SDC)
+- [3_SAMPLE_SCRIPT](3_SYN/3_SAMPLE_SCRIPT): 합성 스크립트 예제
+- [4_SAMPLE_RTL](3_SYN/4_SAMPLE_RTL): 8비트 카운터 RTL
+- [5_SYN](3_SYN/5_SYN): 합성 작업 폴더
+  - [0_SAMPLE](3_SYN/5_SYN/0_SAMPLE): 카운터 합성 스크립트
+  - [1_TASK](3_SYN/5_SYN/1_TASK)
+  - [2_TINY_PROJECT](3_SYN/5_SYN/2_TINY_PROJECT)
+  - [3_COMB_LOGIC](3_SYN/5_SYN/3_COMB_LOGIC)
+  - [4_SEQ_LOGIC](3_SYN/5_SYN/4_SEQ_LOGIC)
+  - [5_FSM](3_SYN/5_SYN/5_FSM)
+
+## [4_EC](4_EC) 논리 등가성 검사
+
+## [5_APR](5_APR) 배치배선
+
+- [0_DOCS](5_APR/0_DOCS): 실습 안내서
+- [1_LIB](5_APR/1_LIB): 표준 셀 라이브러리
+- [2_CONSTRAINTS](5_APR/2_CONSTRAINTS): 타이밍 제약(SDC)
+  - [0_SAMPLE](5_APR/2_CONSTRAINTS/0_SAMPLE): 카운터
+- [3_LEF](5_APR/3_LEF): 셀과 배선층 정보
+- [4_CAP_TABLE](5_APR/4_CAP_TABLE): 배선 저항·정전용량 계산표
+- [5_QRC_TECH](5_APR/5_QRC_TECH): RC 추출용 기술 파일
+- [6_GLN](5_APR/6_GLN): 게이트 넷리스트
+  - [0_SAMPLE](5_APR/6_GLN/0_SAMPLE): 카운터
+- [7_APR](5_APR/7_APR): 배치배선 작업 폴더
+  - [0_SAMPLE](5_APR/7_APR/0_SAMPLE): 카운터 분석 조건과 스톱워치 핀 배치 예제
