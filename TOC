@@ -1,0 +1,65 @@
+RTL_PROJECT 목차
+
+0_DOCS                              참고 문서
+    1_EDU_REF                       강의 자료
+        1_DESIGN                    설계 강의 D1~D7
+        2_IMPLEMENTATION            구현 강의 I1~I3
+    2_TECH_REF                      기술 문서
+
+1_RTL                               RTL 설계
+    0_SAMPLE_SCRIPT                 실행 스크립트 예제
+    1_TASK
+    2_TINY_PROJECT
+    3_COMB_LOGIC                    조합회로
+        1_MUX
+        2_ENCODER
+        3_DECODER
+        4_COMPARATOR
+        5_THREE_STATE_BUS
+            1_DATA_BUS_DRIVER
+            2_MULTIPLEXED_BUS_DRIVER
+            3_BIDIRECTIONAL_BUS_DRIVER
+    4_SEQ_LOGIC                     순차회로
+        1_LATCH
+        2_REGISTER
+        3_FREQ_DIVIDER
+        4_SHIFT_REGISTER
+        5_REGISTER_MAP
+    5_FSM                           유한 상태 머신
+        1_MOORE_MACHINE
+            1_assign_output
+            2_always_output
+            3_reg_output
+        2_MEALY_MACHINE
+
+2_SIM                               시뮬레이션
+    0_SAMPLE                        파이프라인 회로
+
+3_SYN                               합성
+    0_DOCS                          참고 문서
+    1_LIB                           표준 셀 라이브러리
+    2_CONSTRAINTS                   타이밍 제약(SDC)
+    3_SAMPLE_SCRIPT                 합성 스크립트 예제
+    4_SAMPLE_RTL                    카운터 RTL
+    5_SYN                           합성 작업 폴더
+        0_SAMPLE
+        1_TASK
+        2_TINY_PROJECT
+        3_COMB_LOGIC
+        4_SEQ_LOGIC
+        5_FSM
+
+4_EC                                논리 등가성 검사
+
+5_APR                               배치배선
+    0_DOCS                          참고 문서
+    1_LIB                           표준 셀 라이브러리
+    2_CONSTRAINTS                   타이밍 제약(SDC)
+        0_SAMPLE
+    3_LEF                           셀과 배선층 정보
+    4_CAP_TABLE                     배선 저항·정전용량 표
+    5_QRC_TECH                      RC 추출 기술 파일
+    6_GLN                           게이트 넷리스트
+        0_SAMPLE
+    7_APR                           배치배선 작업 폴더
+        0_SAMPLE
